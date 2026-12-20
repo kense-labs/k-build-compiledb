@@ -1,0 +1,8 @@
+{
+  "scope": "compile_commands.json 编译数据库条目生成器，强制绝对工作目录、非空源码与命令，拒绝未转义引号以保证 JSON 结构有效。",
+  "domain": "目录绝对性、文件路径、编译命令与非法字符共 24 组 JSON 条目生成。",
+  "mutant": [
+    "    if dir.len == 0 || dir[0] != 47 {",
+    "    if dir.len == 0 {"
+  ]
+}
