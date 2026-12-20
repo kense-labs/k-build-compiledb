@@ -1,7 +1,7 @@
 namespace build_compiledb;
 
 import std;
-import .internal.core;
+import .internal.build_compiledb_core;
 
 struct CompileEntry {
     ok:   bool      = false,
@@ -20,7 +20,7 @@ fn write_commands(dir: const u8[:], file: const u8[:], cmd: const u8[:]) -> Comp
     if dir.len == 0 || dir[0] != 47 {
         return CompileEntry { ok: false, rc: 1, .. };
     }
-    if file.len == 0 || cmd.len == 0 || core::has_json_unsafe(dir) || core::has_json_unsafe(file) || core::has_json_unsafe(cmd) {
+    if file.len == 0 || cmd.len == 0 || build_compiledb_core::has_json_unsafe(dir) || build_compiledb_core::has_json_unsafe(file) || build_compiledb_core::has_json_unsafe(cmd) {
         return CompileEntry { ok: false, rc: 2, .. };
     }
     var buf: u8[>..] = [];

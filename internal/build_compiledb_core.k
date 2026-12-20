@@ -1,4 +1,4 @@
-namespace core;
+namespace build_compiledb_core;
 
 import std;
 

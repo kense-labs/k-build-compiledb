@@ -1,6 +1,6 @@
 package {
     name = "build_compiledb"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K0893 K 编译数据库生成 (开发与运维 / 构建与包管理)"
