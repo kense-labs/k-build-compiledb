@@ -1,6 +1,6 @@
 # k-build-compiledb
 
-K0893 · 编译数据库生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0893 · 编译数据库生成 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 compile_commands.json 编译数据库条目生成器，强制绝对工作目录、非空源码与命令，拒绝未转义引号以保证 JSON 结构有效。
 
@@ -11,7 +11,7 @@ compile_commands.json 编译数据库条目生成器，强制绝对工作目录�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import build_compiledb;`：
 
 ```sh
-k add kense-labs/k-build-compiledb --version "^0.1.0"
+k add kense-labs/k-build-compiledb --version "^0.1.1"
 k lock
 k audit
 ```
