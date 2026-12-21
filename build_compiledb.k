@@ -9,14 +9,14 @@ struct CompileEntry {
     json: u8[..255] = "",
 }
 
-fn compiledb_diagnostic(rc: i64) -> const u8[:] {
+inline fn compiledb_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "directory_must_be_absolute"; }
     if rc == 2 { return "empty_or_unsafe_field"; }
     return "unknown_error";
 }
 
-fn write_commands(dir: const u8[:], file: const u8[:], cmd: const u8[:]) -> CompileEntry {
+inline fn write_commands(dir: const u8[:], file: const u8[:], cmd: const u8[:]) -> CompileEntry {
     if dir.len == 0 || dir[0] != 47 {
         return CompileEntry { ok: false, rc: 1, .. };
     }
